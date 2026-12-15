@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # رابط خريطة الموقع الرسمية
-Sitemap:https://emiratesrights.com/sitemap.xml
+Sitemap:https://moet-rights.com/sitemap.xml
